@@ -94,7 +94,7 @@ const Signup = () => {
           </div>
           <div className={style.registerLink}>
             <p>
-              Already have an account ? <Link to="/login">Login</Link>
+              Already have an account ? <Link to="/">Login</Link>
             </p>
           </div>
         </motion.div>
